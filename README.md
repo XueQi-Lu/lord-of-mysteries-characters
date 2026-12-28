@@ -1,5 +1,7 @@
 # 《诡秘之主》· 十一人 角色蒸馏
 
+**中文** | [English](README.en.md)
+
 `Agent Skill` · `SillyTavern` · `Character Modeling` · `Fan-made` · `《诡秘之主》同人二创`
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
@@ -257,6 +259,7 @@ klein-perspective/
 ```
 lord-of-mysteries-characters/
 ├── README.md                          # 本文件（中文首页）
+├── README.en.md                       # 英文版
 ├── LICENSE                            # MITNC-1.0
 ├── skills/
 │   ├── klein-perspective/             # 克莱恩·莫雷蒂

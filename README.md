@@ -2,6 +2,8 @@
 
 **中文** | [English](README.en.md)
 
+![封面](preview/cover.png)
+
 `Agent Skill` · `SillyTavern` · `Character Modeling` · `Fan-made` · `《诡秘之主》同人二创`
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
@@ -261,6 +263,8 @@ lord-of-mysteries-characters/
 ├── README.md                          # 本文件（中文首页）
 ├── README.en.md                       # 英文版
 ├── LICENSE                            # MITNC-1.0
+├── preview/
+│   └── cover.png                      # 十一卡封面拼贴
 ├── skills/
 │   ├── klein-perspective/             # 克莱恩·莫雷蒂
 │   ├── audrey-perspective/            # 奥黛丽·霍尔

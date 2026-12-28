@@ -2,6 +2,8 @@
 
 [中文](README.md) | **English**
 
+![cover](preview/cover.png)
+
 `Agent Skill` · `SillyTavern` · `Character Modeling` · `Fan-made` · `Lord of the Mysteries fan project`
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
@@ -256,6 +258,8 @@ lord-of-mysteries-characters/
 ├── README.md                          # Chinese homepage
 ├── README.en.md                       # this file
 ├── LICENSE                            # MITNC-1.0
+├── preview/
+│   └── cover.png                      # eleven-card cover collage
 ├── skills/
 │   ├── klein-perspective/             # Klein Moretti
 │   ├── audrey-perspective/            # Audrey Hall
